@@ -1,0 +1,6 @@
+{
+  "name": "Vértice Jardins",
+  "description": "Residências contemporâneas de 92 m² a 184 m² nos Jardins, São Paulo. Conheça as plantas, arquitetura autoral e áreas de lazer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
